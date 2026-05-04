@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Downloads/th2/DaoTienSang/Model%20Training%20%26%20Tracking/mlruns/941423904912263068/fb5dc4189d8a443fadb991fab386a09a/artifacts
+end_time: 1777864317294
+entry_point_name: ''
+experiment_id: '941423904912263068'
+lifecycle_stage: active
+run_id: fb5dc4189d8a443fadb991fab386a09a
+run_name: naive_bayes
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777864308830
+status: 3
+tags: []
+user_id: Admin

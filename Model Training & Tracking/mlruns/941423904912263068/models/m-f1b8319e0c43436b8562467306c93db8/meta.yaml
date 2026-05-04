@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Downloads/th2/DaoTienSang/Model%20Training%20%26%20Tracking/mlruns/941423904912263068/models/m-f1b8319e0c43436b8562467306c93db8/artifacts
+creation_timestamp: 1777864319286
+experiment_id: '941423904912263068'
+last_updated_timestamp: 1777864323145
+model_id: m-f1b8319e0c43436b8562467306c93db8
+model_type: null
+name: model
+source_run_id: c53e1461b39f47a2b4be47c492450c16
+status: 2
+status_message: null

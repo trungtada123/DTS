@@ -1,0 +1,16 @@
+creation_timestamp: 1777864342071
+current_stage: Staging
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1777864342141
+model_id: m-f1b8319e0c43436b8562467306c93db8
+name: spam_email_model
+run_id: c53e1461b39f47a2b4be47c492450c16
+run_link: null
+source: models:/m-f1b8319e0c43436b8562467306c93db8
+status: READY
+status_message: null
+storage_location: file:///D:/Downloads/th2/DaoTienSang/Model%20Training%20%26%20Tracking/mlruns/941423904912263068/models/m-f1b8319e0c43436b8562467306c93db8/artifacts
+user_id: null
+version: 2
+workspace: default

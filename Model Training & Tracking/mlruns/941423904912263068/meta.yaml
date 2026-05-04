@@ -1,0 +1,8 @@
+artifact_location: file:///D:/Downloads/th2/DaoTienSang/Model%20Training%20%26%20Tracking/mlruns/941423904912263068
+creation_time: 1777864308533
+experiment_id: '941423904912263068'
+last_update_time: 1777864308533
+lifecycle_stage: active
+name: spam_cls
+trace_location: null
+workspace: default

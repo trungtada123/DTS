@@ -1,0 +1,29 @@
+name: mlops
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Run data pipeline
+        run: jupyter nbconvert --to notebook --execute "Data Pipeline/data pipeline.ipynb" --output data_pipeline.out.ipynb
+      - name: Train model
+        run: jupyter nbconvert --to notebook --execute "Model Training & Tracking/train.ipynb" --output train.out.ipynb
+      - name: Register model
+        run: jupyter nbconvert --to notebook --execute "Model Versioning & Registry/registry.ipynb" --output registry.out.ipynb
+      - name: Run test
+        run: |
+          cd "Model Deployment"
+          uvicorn app:app --host 127.0.0.1 --port 8000 &
+          sleep 8
+          python -c "import json, urllib.request; rq=urllib.request.Request('http://127.0.0.1:8000/predict', data=json.dumps({'text':'free win cash now'}).encode(), headers={'Content-Type':'application/json'}, method='POST'); rs=urllib.request.urlopen(rq); out=json.loads(rs.read().decode()); assert out['label'] in ['ham','spam']"

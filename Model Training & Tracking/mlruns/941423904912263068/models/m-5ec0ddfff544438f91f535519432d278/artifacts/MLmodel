@@ -1,0 +1,23 @@
+artifact_path: file:///D:/Downloads/th2/DaoTienSang/Model%20Training%20%26%20Tracking/mlruns/941423904912263068/models/m-5ec0ddfff544438f91f535519432d278/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-5ec0ddfff544438f91f535519432d278
+model_size_bytes: 346498
+model_uuid: m-5ec0ddfff544438f91f535519432d278
+prompts: null
+run_id: fb5dc4189d8a443fadb991fab386a09a
+utc_time_created: '2026-05-04 03:11:49.290092'
